@@ -1,12 +1,12 @@
 # FPS将棋 ダウンロード統計
 
-最終更新：2026-12-13 09:13:57（日本時間）
+最終更新：2026-12-13 22:37:05（日本時間）
 
 | 指標 | 数値 |
 | --- | ---: |
-| 記録済み累計 | **307回** |
-| 公開中ファイルの累計 | 307回 |
-| 前回からの増加 | 71回 |
+| 記録済み累計 | **309回** |
+| 公開中ファイルの累計 | 309回 |
+| 前回からの増加 | 2回 |
 | 対象リリース数 | 48件 |
 
 ## グラフ
@@ -19,6 +19,7 @@
 
 | 日時（日本時間） | 累計 | 増加 |
 | --- | ---: | ---: |
+| 2026-12-13 22:37:05 | 309 | 2 |
 | 2026-12-13 09:13:57 | 307 | 71 |
 | 2026-12-12 10:37:17 | 236 | 0 |
 | 2026-12-11 10:39:04 | 236 | 39 |
@@ -33,13 +34,12 @@
 | 2026-12-05 16:58:59 | 174 | 1 |
 | 2026-12-05 08:19:44 | 173 | 0 |
 | 2026-12-04 17:57:07 | 173 | 0 |
-| 2026-12-03 19:21:10 | 173 | 6 |
 
 ## バージョン別
 
 | バージョン | ダウンロード数 | 状態 |
 | --- | ---: | --- |
-| [v0.23.6](https://github.com/dugite-git/FPSshogi-Releases/releases/tag/v0.23.6) | 18 | 公開中 |
+| [v0.23.6](https://github.com/dugite-git/FPSshogi-Releases/releases/tag/v0.23.6) | 19 | 公開中 |
 | [v0.23.5](https://github.com/dugite-git/FPSshogi-Releases/releases/tag/v0.23.5) | 17 | 公開中 |
 | [v0.23.4](https://github.com/dugite-git/FPSshogi-Releases/releases/tag/v0.23.4) | 17 | 公開中 |
 | [v0.23.3](https://github.com/dugite-git/FPSshogi-Releases/releases/tag/v0.23.3) | 19 | 公開中 |
@@ -80,7 +80,7 @@
 | [v0.18.7](https://github.com/dugite-git/FPSshogi-Releases/releases/tag/v0.18.7) | 3 | 公開中 |
 | [v0.18.6](https://github.com/dugite-git/FPSshogi-Releases/releases/tag/v0.18.6) | 2 | 公開中 |
 | [v0.18.5](https://github.com/dugite-git/FPSshogi-Releases/releases/tag/v0.18.5) | 2 | 公開中 |
-| [v0.18.4](https://github.com/dugite-git/FPSshogi-Releases/releases/tag/v0.18.4) | 5 | 公開中 |
+| [v0.18.4](https://github.com/dugite-git/FPSshogi-Releases/releases/tag/v0.18.4) | 6 | 公開中 |
 | [v0.18.3](https://github.com/dugite-git/FPSshogi-Releases/releases/tag/v0.18.3) | 3 | 公開中 |
 | [v0.18.2](https://github.com/dugite-git/FPSshogi-Releases/releases/tag/v0.18.2) | 2 | 公開中 |
 | [v0.18.1](https://github.com/dugite-git/FPSshogi-Releases/releases/tag/v0.18.1) | 2 | 公開中 |
