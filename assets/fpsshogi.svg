@@ -1,5 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
-<circle cx="128" cy="128" r="103" fill="#d03d23" stroke="#fff0cb" stroke-width="4"/>
 <g id="rifle" transform="translate(128 128) rotate(45)">
 <path fill="#103737" stroke="#fff0cb" stroke-width="8" stroke-linejoin="round" paint-order="stroke" d="M-155 -12H-139V-8H-117V-16H-64L-58 -10H54V-9H86L112 -17H147V21H132L87 8H-57L-79 17H-111L-115 12V8H-139V12H-155Z"/>
 </g>
