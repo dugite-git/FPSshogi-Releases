@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<circle cx="128" cy="128" r="103" fill="#d03d23" stroke="#fff0cb" stroke-width="4"/>
+<g id="rifle" transform="translate(128 128) rotate(45)">
+<path fill="#103737" stroke="#fff0cb" stroke-width="8" stroke-linejoin="round" paint-order="stroke" d="M-155 -12H-139V-8H-117V-16H-64L-58 -10H54V-9H86L112 -17H147V21H132L87 8H-57L-79 17H-111L-115 12V8H-139V12H-155Z"/>
+</g>
+<g id="spear" transform="translate(128 128) rotate(-45)">
+<path fill="#103737" stroke="#fff0cb" stroke-width="8" stroke-linejoin="round" paint-order="stroke" d="M164 0 115 -19 107 -9H104Q96 -18 110 -35Q86 -30 83 -10H67V-7H-125V-12H-148V12H-125V7H67V10H83Q86 30 110 35Q96 18 104 9H107L115 19Z"/><path fill="#fff0cb" d="M114 -10L149 0H114Z"/>
+</g>
+<g id="pawn">
+<path fill="#103737" stroke="#fff0cb" stroke-width="11" stroke-linejoin="round" paint-order="stroke" d="M128 50 183 77 199 204Q200 210 193 210H63Q56 210 57 204L73 77Z"/>
+<path fill="#fff0cb" d="M121 80H135V91H164V102H135V113H174V125H135V148Q135 156 126 156H115L112 145H121V125H82V113H96V91H109V113H121Z M100 130L111 136Q102 151 88 160L80 151Q93 142 100 130Z M154 129Q169 135 178 144L170 154Q159 144 146 138Z M148 149L160 157Q142 181 96 187L91 175Q133 171 149 148Z"/>
+</g>
+</svg>
