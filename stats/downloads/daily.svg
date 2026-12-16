@@ -18,39 +18,40 @@
 <line x1="76" y1="82.00" x2="922" y2="82.00" stroke="#dbe4ee"/>
 <text x="64" y="86.00" text-anchor="end" font-size="12">85</text>
 <text x="64" y="70" text-anchor="end" font-size="12">回</text>
-<rect x="80.23" y="265.00" width="21.75" height="1.00" rx="2" fill="#0f766e"><title>11/19: 0回</title></rect>
-<rect x="110.44" y="260.69" width="21.75" height="4.31" rx="2" fill="#0f766e"><title>11/20: 2回</title></rect>
-<rect x="140.66" y="258.54" width="21.75" height="6.46" rx="2" fill="#0f766e"><title>11/21: 3回</title></rect>
-<rect x="170.87" y="265.00" width="21.75" height="1.00" rx="2" fill="#0f766e"><title>11/22: 0回</title></rect>
-<rect x="201.09" y="241.32" width="21.75" height="23.68" rx="2" fill="#0f766e"><title>11/23: 11回</title></rect>
-<rect x="231.30" y="260.69" width="21.75" height="4.31" rx="2" fill="#0f766e"><title>11/24: 2回</title></rect>
-<rect x="261.52" y="262.85" width="21.75" height="2.15" rx="2" fill="#0f766e"><title>11/25: 1回</title></rect>
-<rect x="291.73" y="247.78" width="21.75" height="17.22" rx="2" fill="#0f766e"><title>11/26: 8回</title></rect>
-<rect x="321.94" y="247.78" width="21.75" height="17.22" rx="2" fill="#0f766e"><title>11/27: 8回</title></rect>
-<rect x="352.16" y="245.62" width="21.75" height="19.38" rx="2" fill="#0f766e"><title>11/28: 9回</title></rect>
-<rect x="382.37" y="260.69" width="21.75" height="4.31" rx="2" fill="#0f766e"><title>11/29: 2回</title></rect>
-<rect x="412.59" y="265.00" width="21.75" height="1.00" rx="2" fill="#0f766e"><title>11/30: 0回</title></rect>
-<rect x="442.80" y="265.00" width="21.75" height="1.00" rx="2" fill="#0f766e"><title>12/01: 0回</title></rect>
-<rect x="473.02" y="265.00" width="21.75" height="1.00" rx="2" fill="#0f766e"><title>12/02: 0回</title></rect>
-<rect x="503.23" y="252.08" width="21.75" height="12.92" rx="2" fill="#0f766e"><title>12/03: 6回</title></rect>
-<rect x="533.44" y="265.00" width="21.75" height="1.00" rx="2" fill="#0f766e"><title>12/04: 0回</title></rect>
-<rect x="563.66" y="262.85" width="21.75" height="2.15" rx="2" fill="#0f766e"><title>12/05: 1回</title></rect>
-<rect x="593.87" y="265.00" width="21.75" height="1.00" rx="2" fill="#0f766e"><title>12/06: 0回</title></rect>
-<rect x="624.09" y="262.85" width="21.75" height="2.15" rx="2" fill="#0f766e"><title>12/07: 1回</title></rect>
-<rect x="654.30" y="265.00" width="21.75" height="1.00" rx="2" fill="#0f766e"><title>12/08: 0回</title></rect>
-<rect x="684.52" y="224.09" width="21.75" height="40.91" rx="2" fill="#0f766e"><title>12/09: 19回</title></rect>
-<rect x="714.73" y="258.54" width="21.75" height="6.46" rx="2" fill="#0f766e"><title>12/10: 3回</title></rect>
-<rect x="744.94" y="181.04" width="21.75" height="83.96" rx="2" fill="#0f766e"><title>12/11: 39回</title></rect>
-<rect x="775.16" y="265.00" width="21.75" height="1.00" rx="2" fill="#0f766e"><title>12/12: 0回</title></rect>
-<rect x="805.37" y="107.84" width="21.75" height="157.16" rx="2" fill="#0f766e"><title>12/13: 73回</title></rect>
-<rect x="835.59" y="174.58" width="21.75" height="90.42" rx="2" fill="#0f766e"><title>12/14: 42回</title></rect>
-<rect x="865.80" y="230.55" width="21.75" height="34.45" rx="2" fill="#0f766e"><title>12/15: 16回</title></rect>
-<rect x="896.02" y="202.56" width="21.75" height="62.44" rx="2" fill="#0f766e"><title>12/16: 29回</title></rect>
-<text x="91.11" y="289" text-anchor="start" font-size="11">11/19</text>
-<text x="242.18" y="289" text-anchor="middle" font-size="11">11/24</text>
-<text x="423.46" y="289" text-anchor="middle" font-size="11">11/30</text>
-<text x="574.54" y="289" text-anchor="middle" font-size="11">12/05</text>
-<text x="755.82" y="289" text-anchor="middle" font-size="11">12/11</text>
-<text x="906.89" y="289" text-anchor="end" font-size="11">12/16</text>
+<rect x="80.08" y="265.00" width="21.00" height="1.00" rx="2" fill="#0f766e"><title>11/19: 0回</title></rect>
+<rect x="109.26" y="260.69" width="21.00" height="4.31" rx="2" fill="#0f766e"><title>11/20: 2回</title></rect>
+<rect x="138.43" y="258.54" width="21.00" height="6.46" rx="2" fill="#0f766e"><title>11/21: 3回</title></rect>
+<rect x="167.60" y="265.00" width="21.00" height="1.00" rx="2" fill="#0f766e"><title>11/22: 0回</title></rect>
+<rect x="196.77" y="241.32" width="21.00" height="23.68" rx="2" fill="#0f766e"><title>11/23: 11回</title></rect>
+<rect x="225.95" y="260.69" width="21.00" height="4.31" rx="2" fill="#0f766e"><title>11/24: 2回</title></rect>
+<rect x="255.12" y="262.85" width="21.00" height="2.15" rx="2" fill="#0f766e"><title>11/25: 1回</title></rect>
+<rect x="284.29" y="247.78" width="21.00" height="17.22" rx="2" fill="#0f766e"><title>11/26: 8回</title></rect>
+<rect x="313.46" y="247.78" width="21.00" height="17.22" rx="2" fill="#0f766e"><title>11/27: 8回</title></rect>
+<rect x="342.64" y="245.62" width="21.00" height="19.38" rx="2" fill="#0f766e"><title>11/28: 9回</title></rect>
+<rect x="371.81" y="260.69" width="21.00" height="4.31" rx="2" fill="#0f766e"><title>11/29: 2回</title></rect>
+<rect x="400.98" y="265.00" width="21.00" height="1.00" rx="2" fill="#0f766e"><title>11/30: 0回</title></rect>
+<rect x="430.15" y="265.00" width="21.00" height="1.00" rx="2" fill="#0f766e"><title>12/01: 0回</title></rect>
+<rect x="459.33" y="265.00" width="21.00" height="1.00" rx="2" fill="#0f766e"><title>12/02: 0回</title></rect>
+<rect x="488.50" y="252.08" width="21.00" height="12.92" rx="2" fill="#0f766e"><title>12/03: 6回</title></rect>
+<rect x="517.67" y="265.00" width="21.00" height="1.00" rx="2" fill="#0f766e"><title>12/04: 0回</title></rect>
+<rect x="546.84" y="262.85" width="21.00" height="2.15" rx="2" fill="#0f766e"><title>12/05: 1回</title></rect>
+<rect x="576.02" y="265.00" width="21.00" height="1.00" rx="2" fill="#0f766e"><title>12/06: 0回</title></rect>
+<rect x="605.19" y="262.85" width="21.00" height="2.15" rx="2" fill="#0f766e"><title>12/07: 1回</title></rect>
+<rect x="634.36" y="265.00" width="21.00" height="1.00" rx="2" fill="#0f766e"><title>12/08: 0回</title></rect>
+<rect x="663.53" y="224.09" width="21.00" height="40.91" rx="2" fill="#0f766e"><title>12/09: 19回</title></rect>
+<rect x="692.70" y="258.54" width="21.00" height="6.46" rx="2" fill="#0f766e"><title>12/10: 3回</title></rect>
+<rect x="721.88" y="181.04" width="21.00" height="83.96" rx="2" fill="#0f766e"><title>12/11: 39回</title></rect>
+<rect x="751.05" y="265.00" width="21.00" height="1.00" rx="2" fill="#0f766e"><title>12/12: 0回</title></rect>
+<rect x="780.22" y="107.84" width="21.00" height="157.16" rx="2" fill="#0f766e"><title>12/13: 73回</title></rect>
+<rect x="809.39" y="174.58" width="21.00" height="90.42" rx="2" fill="#0f766e"><title>12/14: 42回</title></rect>
+<rect x="838.57" y="230.55" width="21.00" height="34.45" rx="2" fill="#0f766e"><title>12/15: 16回</title></rect>
+<rect x="867.74" y="202.56" width="21.00" height="62.44" rx="2" fill="#0f766e"><title>12/16: 29回</title></rect>
+<rect x="896.91" y="262.85" width="21.00" height="2.15" rx="2" fill="#0f766e"><title>12/17: 1回</title></rect>
+<text x="90.59" y="289" text-anchor="start" font-size="11">11/19</text>
+<text x="265.62" y="289" text-anchor="middle" font-size="11">11/25</text>
+<text x="411.48" y="289" text-anchor="middle" font-size="11">11/30</text>
+<text x="586.52" y="289" text-anchor="middle" font-size="11">12/06</text>
+<text x="732.38" y="289" text-anchor="middle" font-size="11">12/11</text>
+<text x="907.41" y="289" text-anchor="end" font-size="11">12/17</text>
 <text x="28" y="322" font-size="12" fill="#475569">確認日（日本時間）／ —：未計測</text>
 </g></svg>
