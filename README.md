@@ -24,7 +24,7 @@ Windows 64ビット版です。[最新版のZIP](https://github.com/dugite-git/F
 
 ## クレジット
 
-音声に効果音ラボ・Kenney、操作アイコンにPhosphor Icons・Kenney、書体にNoto Sans CJK JPを使用しています。各素材の出典と利用条件は配布ZIP内の `THIRD_PARTY_*.md` とライセンス文書をご覧ください。
+音声に効果音ラボ・Kenney、操作アイコンにPhosphor Icons・Kenney、書体にNoto Sans CJK JPを使用しています。各素材の出典と利用条件は、配布ZIP内の `CREDITS.txt` と `licenses/` フォルダーに記載しています。旧Unity版では `THIRD_PARTY_*.md` と同梱のライセンス文書をご覧ください。
 
 ## 実況・配信について
 
