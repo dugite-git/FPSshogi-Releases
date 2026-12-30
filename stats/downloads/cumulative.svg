@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title desc">
 <title id="title">累計ダウンロード数</title>
-<desc id="desc">Windows版・記録済み累計／観測 82回。単位：ダウンロード回数。</desc>
+<desc id="desc">Windows版・記録済み累計／観測 83回。単位：ダウンロード回数。</desc>
 <rect width="960" height="340" rx="12" fill="#f8fafc"/>
 <g font-family="Noto Sans CJK JP, Noto Sans JP, sans-serif" fill="#172554">
 <text x="28" y="34" font-size="20" font-weight="700">累計ダウンロード数</text>
-<text x="28" y="59" font-size="12" fill="#475569">Windows版・記録済み累計／観測 82回</text>
+<text x="28" y="59" font-size="12" fill="#475569">Windows版・記録済み累計／観測 83回</text>
 <line x1="76" y1="265.00" x2="922" y2="265.00" stroke="#dbe4ee"/>
 <text x="64" y="269.00" text-anchor="end" font-size="12">0</text>
 <line x1="76" y1="228.40" x2="922" y2="228.40" stroke="#dbe4ee"/>
@@ -18,95 +18,96 @@
 <line x1="76" y1="82.00" x2="922" y2="82.00" stroke="#dbe4ee"/>
 <text x="64" y="86.00" text-anchor="end" font-size="12">545</text>
 <text x="64" y="70" text-anchor="end" font-size="12">回</text>
-<polyline points="76.00,224.37 76.09,224.37 76.31,224.37 88.84,224.37 96.15,223.70 104.49,223.36 117.03,222.69 124.76,222.69 129.56,222.69 137.71,222.69 145.88,220.34 159.39,219.00 170.30,219.00 182.28,218.33 195.23,217.99 210.80,216.31 222.92,215.30 237.00,212.62 252.38,209.60 264.37,209.60 272.20,208.92 285.05,208.92 293.20,208.92 306.88,208.92 326.41,208.92 346.43,208.92 371.29,206.91 391.04,206.91 403.60,206.91 411.16,206.57 419.28,206.57 431.94,206.57 440.22,206.24 453.55,206.24 471.58,206.24 485.06,206.24 498.25,199.86 514.55,198.85 531.45,185.76 552.40,185.76 572.16,161.92 583.85,161.24 598.62,147.14 618.54,141.77 638.17,132.03 651.45,131.70 661.13,131.70 669.10,131.36 673.86,129.34 681.67,128.34 690.00,125.32 694.81,125.32 702.51,125.32 710.26,125.32 715.14,125.32 723.34,125.32 731.53,124.64 736.36,121.29 744.84,121.29 755.42,118.60 766.66,117.26 774.63,115.24 779.51,115.24 787.09,114.57 795.51,114.57 800.34,114.23 808.16,112.56 816.39,112.56 821.28,112.56 829.17,112.56 837.41,112.56 842.27,112.22 849.95,109.53 857.64,109.53 862.21,109.53 870.74,108.19 879.03,108.19 883.66,108.19 892.54,108.19 903.29,108.19 913.90,107.86 922.00,107.18" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<polyline points="76.00,224.37 76.09,224.37 76.30,224.37 88.66,224.37 95.86,223.70 104.08,223.36 116.43,222.69 124.06,222.69 128.79,222.69 136.82,222.69 144.87,220.34 158.19,219.00 168.94,219.00 180.75,218.33 193.51,217.99 208.86,216.31 220.81,215.30 234.68,212.62 249.84,209.60 261.66,209.60 269.38,208.92 282.04,208.92 290.07,208.92 303.56,208.92 322.81,208.92 342.53,208.92 367.04,206.91 386.50,206.91 398.88,206.91 406.34,206.57 414.34,206.57 426.81,206.57 434.98,206.24 448.12,206.24 465.89,206.24 479.17,206.24 492.17,199.86 508.24,198.85 524.90,185.76 545.54,185.76 565.01,161.92 576.54,161.24 591.09,147.14 610.73,141.77 630.08,132.03 643.17,131.70 652.71,131.70 660.56,131.36 665.25,129.34 672.96,128.34 681.16,125.32 685.90,125.32 693.49,125.32 701.13,125.32 705.94,125.32 714.02,125.32 722.09,124.64 726.85,121.29 735.21,121.29 745.64,118.60 756.72,117.26 764.57,115.24 769.38,115.24 776.85,114.57 785.15,114.57 789.91,114.23 797.62,112.56 805.73,112.56 810.55,112.56 818.33,112.56 826.45,112.56 831.24,112.22 838.81,109.53 846.39,109.53 850.90,109.53 859.30,108.19 867.47,108.19 872.04,108.19 880.78,108.19 891.38,108.19 901.84,107.86 909.82,107.18 922.00,106.51" fill="none" stroke="#2563eb" stroke-width="2.5"/>
 <circle cx="76.00" cy="224.37" r="2" fill="#2563eb"><title>11/19 17:24: 121回</title></circle>
 <circle cx="76.09" cy="224.37" r="2" fill="#2563eb"><title>11/19 17:30: 121回</title></circle>
-<circle cx="76.31" cy="224.37" r="2" fill="#2563eb"><title>11/19 17:45: 121回</title></circle>
-<circle cx="88.84" cy="224.37" r="2" fill="#2563eb"><title>11/20 08:06: 121回</title></circle>
-<circle cx="96.15" cy="223.70" r="2" fill="#2563eb"><title>11/20 16:27: 123回</title></circle>
-<circle cx="104.49" cy="223.36" r="2" fill="#2563eb"><title>11/21 02:00: 124回</title></circle>
-<circle cx="117.03" cy="222.69" r="2" fill="#2563eb"><title>11/21 16:21: 126回</title></circle>
-<circle cx="124.76" cy="222.69" r="2" fill="#2563eb"><title>11/22 01:12: 126回</title></circle>
-<circle cx="129.56" cy="222.69" r="2" fill="#2563eb"><title>11/22 06:42: 126回</title></circle>
-<circle cx="137.71" cy="222.69" r="2" fill="#2563eb"><title>11/22 16:01: 126回</title></circle>
-<circle cx="145.88" cy="220.34" r="2" fill="#2563eb"><title>11/23 01:22: 133回</title></circle>
-<circle cx="159.39" cy="219.00" r="2" fill="#2563eb"><title>11/23 16:50: 137回</title></circle>
-<circle cx="170.30" cy="219.00" r="2" fill="#2563eb"><title>11/24 05:19: 137回</title></circle>
-<circle cx="182.28" cy="218.33" r="2" fill="#2563eb"><title>11/24 19:02: 139回</title></circle>
-<circle cx="195.23" cy="217.99" r="2" fill="#2563eb"><title>11/25 09:51: 140回</title></circle>
-<circle cx="210.80" cy="216.31" r="2" fill="#2563eb"><title>11/26 03:40: 145回</title></circle>
-<circle cx="222.92" cy="215.30" r="2" fill="#2563eb"><title>11/26 17:33: 148回</title></circle>
-<circle cx="237.00" cy="212.62" r="2" fill="#2563eb"><title>11/27 09:39: 156回</title></circle>
-<circle cx="252.38" cy="209.60" r="2" fill="#2563eb"><title>11/28 03:15: 165回</title></circle>
-<circle cx="264.37" cy="209.60" r="2" fill="#2563eb"><title>11/28 16:59: 165回</title></circle>
-<circle cx="272.20" cy="208.92" r="2" fill="#2563eb"><title>11/29 01:56: 167回</title></circle>
-<circle cx="285.05" cy="208.92" r="2" fill="#2563eb"><title>11/29 16:39: 167回</title></circle>
-<circle cx="293.20" cy="208.92" r="2" fill="#2563eb"><title>11/30 01:58: 167回</title></circle>
-<circle cx="306.88" cy="208.92" r="2" fill="#2563eb"><title>11/30 17:38: 167回</title></circle>
-<circle cx="326.41" cy="208.92" r="2" fill="#2563eb"><title>12/01 15:59: 167回</title></circle>
-<circle cx="346.43" cy="208.92" r="2" fill="#2563eb"><title>12/02 14:53: 167回</title></circle>
-<circle cx="371.29" cy="206.91" r="2" fill="#2563eb"><title>12/03 19:21: 173回</title></circle>
-<circle cx="391.04" cy="206.91" r="2" fill="#2563eb"><title>12/04 17:57: 173回</title></circle>
-<circle cx="403.60" cy="206.91" r="2" fill="#2563eb"><title>12/05 08:19: 173回</title></circle>
-<circle cx="411.16" cy="206.57" r="2" fill="#2563eb"><title>12/05 16:58: 174回</title></circle>
-<circle cx="419.28" cy="206.57" r="2" fill="#2563eb"><title>12/06 02:16: 174回</title></circle>
-<circle cx="431.94" cy="206.57" r="2" fill="#2563eb"><title>12/06 16:45: 174回</title></circle>
-<circle cx="440.22" cy="206.24" r="2" fill="#2563eb"><title>12/07 02:14: 175回</title></circle>
-<circle cx="453.55" cy="206.24" r="2" fill="#2563eb"><title>12/07 17:29: 175回</title></circle>
-<circle cx="471.58" cy="206.24" r="2" fill="#2563eb"><title>12/08 14:07: 175回</title></circle>
-<circle cx="485.06" cy="206.24" r="2" fill="#2563eb"><title>12/09 05:33: 175回</title></circle>
-<circle cx="498.25" cy="199.86" r="2" fill="#2563eb"><title>12/09 20:39: 194回</title></circle>
-<circle cx="514.55" cy="198.85" r="2" fill="#2563eb"><title>12/10 15:18: 197回</title></circle>
-<circle cx="531.45" cy="185.76" r="2" fill="#2563eb"><title>12/11 10:39: 236回</title></circle>
-<circle cx="552.40" cy="185.76" r="2" fill="#2563eb"><title>12/12 10:37: 236回</title></circle>
-<circle cx="572.16" cy="161.92" r="2" fill="#2563eb"><title>12/13 09:13: 307回</title></circle>
-<circle cx="583.85" cy="161.24" r="2" fill="#2563eb"><title>12/13 22:37: 309回</title></circle>
-<circle cx="598.62" cy="147.14" r="2" fill="#2563eb"><title>12/14 15:30: 351回</title></circle>
-<circle cx="618.54" cy="141.77" r="2" fill="#2563eb"><title>12/15 14:18: 367回</title></circle>
-<circle cx="638.17" cy="132.03" r="2" fill="#2563eb"><title>12/16 12:47: 396回</title></circle>
-<circle cx="651.45" cy="131.70" r="2" fill="#2563eb"><title>12/17 03:59: 397回</title></circle>
-<circle cx="661.13" cy="131.70" r="2" fill="#2563eb"><title>12/17 15:03: 397回</title></circle>
-<circle cx="669.10" cy="131.36" r="2" fill="#2563eb"><title>12/18 00:10: 398回</title></circle>
-<circle cx="673.86" cy="129.34" r="2" fill="#2563eb"><title>12/18 05:37: 404回</title></circle>
-<circle cx="681.67" cy="128.34" r="2" fill="#2563eb"><title>12/18 14:34: 407回</title></circle>
-<circle cx="690.00" cy="125.32" r="2" fill="#2563eb"><title>12/19 00:05: 416回</title></circle>
-<circle cx="694.81" cy="125.32" r="2" fill="#2563eb"><title>12/19 05:36: 416回</title></circle>
-<circle cx="702.51" cy="125.32" r="2" fill="#2563eb"><title>12/19 14:24: 416回</title></circle>
-<circle cx="710.26" cy="125.32" r="2" fill="#2563eb"><title>12/19 23:17: 416回</title></circle>
-<circle cx="715.14" cy="125.32" r="2" fill="#2563eb"><title>12/20 04:52: 416回</title></circle>
-<circle cx="723.34" cy="125.32" r="2" fill="#2563eb"><title>12/20 14:15: 416回</title></circle>
-<circle cx="731.53" cy="124.64" r="2" fill="#2563eb"><title>12/20 23:37: 418回</title></circle>
-<circle cx="736.36" cy="121.29" r="2" fill="#2563eb"><title>12/21 05:09: 428回</title></circle>
-<circle cx="744.84" cy="121.29" r="2" fill="#2563eb"><title>12/21 14:51: 428回</title></circle>
-<circle cx="755.42" cy="118.60" r="2" fill="#2563eb"><title>12/22 02:58: 436回</title></circle>
-<circle cx="766.66" cy="117.26" r="2" fill="#2563eb"><title>12/22 15:49: 440回</title></circle>
-<circle cx="774.63" cy="115.24" r="2" fill="#2563eb"><title>12/23 00:57: 446回</title></circle>
-<circle cx="779.51" cy="115.24" r="2" fill="#2563eb"><title>12/23 06:32: 446回</title></circle>
-<circle cx="787.09" cy="114.57" r="2" fill="#2563eb"><title>12/23 15:12: 448回</title></circle>
-<circle cx="795.51" cy="114.57" r="2" fill="#2563eb"><title>12/24 00:50: 448回</title></circle>
-<circle cx="800.34" cy="114.23" r="2" fill="#2563eb"><title>12/24 06:22: 449回</title></circle>
-<circle cx="808.16" cy="112.56" r="2" fill="#2563eb"><title>12/24 15:19: 454回</title></circle>
-<circle cx="816.39" cy="112.56" r="2" fill="#2563eb"><title>12/25 00:44: 454回</title></circle>
-<circle cx="821.28" cy="112.56" r="2" fill="#2563eb"><title>12/25 06:20: 454回</title></circle>
-<circle cx="829.17" cy="112.56" r="2" fill="#2563eb"><title>12/25 15:22: 454回</title></circle>
-<circle cx="837.41" cy="112.56" r="2" fill="#2563eb"><title>12/26 00:48: 454回</title></circle>
-<circle cx="842.27" cy="112.22" r="2" fill="#2563eb"><title>12/26 06:21: 455回</title></circle>
-<circle cx="849.95" cy="109.53" r="2" fill="#2563eb"><title>12/26 15:09: 463回</title></circle>
-<circle cx="857.64" cy="109.53" r="2" fill="#2563eb"><title>12/26 23:57: 463回</title></circle>
-<circle cx="862.21" cy="109.53" r="2" fill="#2563eb"><title>12/27 05:11: 463回</title></circle>
-<circle cx="870.74" cy="108.19" r="2" fill="#2563eb"><title>12/27 14:57: 467回</title></circle>
-<circle cx="879.03" cy="108.19" r="2" fill="#2563eb"><title>12/28 00:25: 467回</title></circle>
-<circle cx="883.66" cy="108.19" r="2" fill="#2563eb"><title>12/28 05:44: 467回</title></circle>
-<circle cx="892.54" cy="108.19" r="2" fill="#2563eb"><title>12/28 15:53: 467回</title></circle>
-<circle cx="903.29" cy="108.19" r="2" fill="#2563eb"><title>12/29 04:12: 467回</title></circle>
-<circle cx="913.90" cy="107.86" r="2" fill="#2563eb"><title>12/29 16:20: 468回</title></circle>
-<circle cx="922.00" cy="107.18" r="2" fill="#2563eb"><title>12/30 01:36: 470回</title></circle>
-<text x="922.00" y="95.18" text-anchor="end" font-size="14" font-weight="700">470</text>
+<circle cx="76.30" cy="224.37" r="2" fill="#2563eb"><title>11/19 17:45: 121回</title></circle>
+<circle cx="88.66" cy="224.37" r="2" fill="#2563eb"><title>11/20 08:06: 121回</title></circle>
+<circle cx="95.86" cy="223.70" r="2" fill="#2563eb"><title>11/20 16:27: 123回</title></circle>
+<circle cx="104.08" cy="223.36" r="2" fill="#2563eb"><title>11/21 02:00: 124回</title></circle>
+<circle cx="116.43" cy="222.69" r="2" fill="#2563eb"><title>11/21 16:21: 126回</title></circle>
+<circle cx="124.06" cy="222.69" r="2" fill="#2563eb"><title>11/22 01:12: 126回</title></circle>
+<circle cx="128.79" cy="222.69" r="2" fill="#2563eb"><title>11/22 06:42: 126回</title></circle>
+<circle cx="136.82" cy="222.69" r="2" fill="#2563eb"><title>11/22 16:01: 126回</title></circle>
+<circle cx="144.87" cy="220.34" r="2" fill="#2563eb"><title>11/23 01:22: 133回</title></circle>
+<circle cx="158.19" cy="219.00" r="2" fill="#2563eb"><title>11/23 16:50: 137回</title></circle>
+<circle cx="168.94" cy="219.00" r="2" fill="#2563eb"><title>11/24 05:19: 137回</title></circle>
+<circle cx="180.75" cy="218.33" r="2" fill="#2563eb"><title>11/24 19:02: 139回</title></circle>
+<circle cx="193.51" cy="217.99" r="2" fill="#2563eb"><title>11/25 09:51: 140回</title></circle>
+<circle cx="208.86" cy="216.31" r="2" fill="#2563eb"><title>11/26 03:40: 145回</title></circle>
+<circle cx="220.81" cy="215.30" r="2" fill="#2563eb"><title>11/26 17:33: 148回</title></circle>
+<circle cx="234.68" cy="212.62" r="2" fill="#2563eb"><title>11/27 09:39: 156回</title></circle>
+<circle cx="249.84" cy="209.60" r="2" fill="#2563eb"><title>11/28 03:15: 165回</title></circle>
+<circle cx="261.66" cy="209.60" r="2" fill="#2563eb"><title>11/28 16:59: 165回</title></circle>
+<circle cx="269.38" cy="208.92" r="2" fill="#2563eb"><title>11/29 01:56: 167回</title></circle>
+<circle cx="282.04" cy="208.92" r="2" fill="#2563eb"><title>11/29 16:39: 167回</title></circle>
+<circle cx="290.07" cy="208.92" r="2" fill="#2563eb"><title>11/30 01:58: 167回</title></circle>
+<circle cx="303.56" cy="208.92" r="2" fill="#2563eb"><title>11/30 17:38: 167回</title></circle>
+<circle cx="322.81" cy="208.92" r="2" fill="#2563eb"><title>12/01 15:59: 167回</title></circle>
+<circle cx="342.53" cy="208.92" r="2" fill="#2563eb"><title>12/02 14:53: 167回</title></circle>
+<circle cx="367.04" cy="206.91" r="2" fill="#2563eb"><title>12/03 19:21: 173回</title></circle>
+<circle cx="386.50" cy="206.91" r="2" fill="#2563eb"><title>12/04 17:57: 173回</title></circle>
+<circle cx="398.88" cy="206.91" r="2" fill="#2563eb"><title>12/05 08:19: 173回</title></circle>
+<circle cx="406.34" cy="206.57" r="2" fill="#2563eb"><title>12/05 16:58: 174回</title></circle>
+<circle cx="414.34" cy="206.57" r="2" fill="#2563eb"><title>12/06 02:16: 174回</title></circle>
+<circle cx="426.81" cy="206.57" r="2" fill="#2563eb"><title>12/06 16:45: 174回</title></circle>
+<circle cx="434.98" cy="206.24" r="2" fill="#2563eb"><title>12/07 02:14: 175回</title></circle>
+<circle cx="448.12" cy="206.24" r="2" fill="#2563eb"><title>12/07 17:29: 175回</title></circle>
+<circle cx="465.89" cy="206.24" r="2" fill="#2563eb"><title>12/08 14:07: 175回</title></circle>
+<circle cx="479.17" cy="206.24" r="2" fill="#2563eb"><title>12/09 05:33: 175回</title></circle>
+<circle cx="492.17" cy="199.86" r="2" fill="#2563eb"><title>12/09 20:39: 194回</title></circle>
+<circle cx="508.24" cy="198.85" r="2" fill="#2563eb"><title>12/10 15:18: 197回</title></circle>
+<circle cx="524.90" cy="185.76" r="2" fill="#2563eb"><title>12/11 10:39: 236回</title></circle>
+<circle cx="545.54" cy="185.76" r="2" fill="#2563eb"><title>12/12 10:37: 236回</title></circle>
+<circle cx="565.01" cy="161.92" r="2" fill="#2563eb"><title>12/13 09:13: 307回</title></circle>
+<circle cx="576.54" cy="161.24" r="2" fill="#2563eb"><title>12/13 22:37: 309回</title></circle>
+<circle cx="591.09" cy="147.14" r="2" fill="#2563eb"><title>12/14 15:30: 351回</title></circle>
+<circle cx="610.73" cy="141.77" r="2" fill="#2563eb"><title>12/15 14:18: 367回</title></circle>
+<circle cx="630.08" cy="132.03" r="2" fill="#2563eb"><title>12/16 12:47: 396回</title></circle>
+<circle cx="643.17" cy="131.70" r="2" fill="#2563eb"><title>12/17 03:59: 397回</title></circle>
+<circle cx="652.71" cy="131.70" r="2" fill="#2563eb"><title>12/17 15:03: 397回</title></circle>
+<circle cx="660.56" cy="131.36" r="2" fill="#2563eb"><title>12/18 00:10: 398回</title></circle>
+<circle cx="665.25" cy="129.34" r="2" fill="#2563eb"><title>12/18 05:37: 404回</title></circle>
+<circle cx="672.96" cy="128.34" r="2" fill="#2563eb"><title>12/18 14:34: 407回</title></circle>
+<circle cx="681.16" cy="125.32" r="2" fill="#2563eb"><title>12/19 00:05: 416回</title></circle>
+<circle cx="685.90" cy="125.32" r="2" fill="#2563eb"><title>12/19 05:36: 416回</title></circle>
+<circle cx="693.49" cy="125.32" r="2" fill="#2563eb"><title>12/19 14:24: 416回</title></circle>
+<circle cx="701.13" cy="125.32" r="2" fill="#2563eb"><title>12/19 23:17: 416回</title></circle>
+<circle cx="705.94" cy="125.32" r="2" fill="#2563eb"><title>12/20 04:52: 416回</title></circle>
+<circle cx="714.02" cy="125.32" r="2" fill="#2563eb"><title>12/20 14:15: 416回</title></circle>
+<circle cx="722.09" cy="124.64" r="2" fill="#2563eb"><title>12/20 23:37: 418回</title></circle>
+<circle cx="726.85" cy="121.29" r="2" fill="#2563eb"><title>12/21 05:09: 428回</title></circle>
+<circle cx="735.21" cy="121.29" r="2" fill="#2563eb"><title>12/21 14:51: 428回</title></circle>
+<circle cx="745.64" cy="118.60" r="2" fill="#2563eb"><title>12/22 02:58: 436回</title></circle>
+<circle cx="756.72" cy="117.26" r="2" fill="#2563eb"><title>12/22 15:49: 440回</title></circle>
+<circle cx="764.57" cy="115.24" r="2" fill="#2563eb"><title>12/23 00:57: 446回</title></circle>
+<circle cx="769.38" cy="115.24" r="2" fill="#2563eb"><title>12/23 06:32: 446回</title></circle>
+<circle cx="776.85" cy="114.57" r="2" fill="#2563eb"><title>12/23 15:12: 448回</title></circle>
+<circle cx="785.15" cy="114.57" r="2" fill="#2563eb"><title>12/24 00:50: 448回</title></circle>
+<circle cx="789.91" cy="114.23" r="2" fill="#2563eb"><title>12/24 06:22: 449回</title></circle>
+<circle cx="797.62" cy="112.56" r="2" fill="#2563eb"><title>12/24 15:19: 454回</title></circle>
+<circle cx="805.73" cy="112.56" r="2" fill="#2563eb"><title>12/25 00:44: 454回</title></circle>
+<circle cx="810.55" cy="112.56" r="2" fill="#2563eb"><title>12/25 06:20: 454回</title></circle>
+<circle cx="818.33" cy="112.56" r="2" fill="#2563eb"><title>12/25 15:22: 454回</title></circle>
+<circle cx="826.45" cy="112.56" r="2" fill="#2563eb"><title>12/26 00:48: 454回</title></circle>
+<circle cx="831.24" cy="112.22" r="2" fill="#2563eb"><title>12/26 06:21: 455回</title></circle>
+<circle cx="838.81" cy="109.53" r="2" fill="#2563eb"><title>12/26 15:09: 463回</title></circle>
+<circle cx="846.39" cy="109.53" r="2" fill="#2563eb"><title>12/26 23:57: 463回</title></circle>
+<circle cx="850.90" cy="109.53" r="2" fill="#2563eb"><title>12/27 05:11: 463回</title></circle>
+<circle cx="859.30" cy="108.19" r="2" fill="#2563eb"><title>12/27 14:57: 467回</title></circle>
+<circle cx="867.47" cy="108.19" r="2" fill="#2563eb"><title>12/28 00:25: 467回</title></circle>
+<circle cx="872.04" cy="108.19" r="2" fill="#2563eb"><title>12/28 05:44: 467回</title></circle>
+<circle cx="880.78" cy="108.19" r="2" fill="#2563eb"><title>12/28 15:53: 467回</title></circle>
+<circle cx="891.38" cy="108.19" r="2" fill="#2563eb"><title>12/29 04:12: 467回</title></circle>
+<circle cx="901.84" cy="107.86" r="2" fill="#2563eb"><title>12/29 16:20: 468回</title></circle>
+<circle cx="909.82" cy="107.18" r="2" fill="#2563eb"><title>12/30 01:36: 470回</title></circle>
+<circle cx="922.00" cy="106.51" r="2" fill="#2563eb"><title>12/30 15:45: 472回</title></circle>
+<text x="922.00" y="94.51" text-anchor="end" font-size="14" font-weight="700">472</text>
 <text x="76.00" y="289" text-anchor="start" font-size="11">11/19 17:24</text>
-<text x="222.92" y="289" text-anchor="middle" font-size="11">11/26 17:33</text>
-<text x="440.22" y="289" text-anchor="middle" font-size="11">12/07 02:14</text>
-<text x="681.67" y="289" text-anchor="middle" font-size="11">12/18 14:34</text>
-<text x="800.34" y="289" text-anchor="middle" font-size="11">12/24 06:22</text>
-<text x="922.00" y="289" text-anchor="end" font-size="11">12/30 01:36</text>
+<text x="220.81" y="289" text-anchor="middle" font-size="11">11/26 17:33</text>
+<text x="448.12" y="289" text-anchor="middle" font-size="11">12/07 17:29</text>
+<text x="672.96" y="289" text-anchor="middle" font-size="11">12/18 14:34</text>
+<text x="797.62" y="289" text-anchor="middle" font-size="11">12/24 15:19</text>
+<text x="922.00" y="289" text-anchor="end" font-size="11">12/30 15:45</text>
 <text x="28" y="322" font-size="12" fill="#475569">観測日時（日本時間）</text>
 </g></svg>
